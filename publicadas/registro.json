@@ -1337,5 +1337,20 @@
       "2026-12-01_7-aguas-vermelho.jpg",
       "2026-12-01_8-glossario.jpg"
     ]
+  },
+  "2026-12-02": {
+    "dia_do_ciclo": 23,
+    "bloco": "Regeneração",
+    "foco": "Resistência",
+    "slides": [
+      "2026-12-02_1-capa.jpg",
+      "2026-12-02_2-verde.jpg",
+      "2026-12-02_3-amarelo.jpg",
+      "2026-12-02_4-vermelho.jpg",
+      "2026-12-02_5-app.jpg",
+      "2026-12-02_6-aguas-amarelo.jpg",
+      "2026-12-02_7-aguas-vermelho.jpg",
+      "2026-12-02_8-glossario.jpg"
+    ]
   }
 }
