@@ -1412,5 +1412,20 @@
       "2026-12-06_7-aguas-vermelho.jpg",
       "2026-12-06_8-glossario.jpg"
     ]
+  },
+  "2026-12-07": {
+    "dia_do_ciclo": 28,
+    "bloco": "Regeneração",
+    "foco": "Recuperação",
+    "slides": [
+      "2026-12-07_1-capa.jpg",
+      "2026-12-07_2-verde.jpg",
+      "2026-12-07_3-amarelo.jpg",
+      "2026-12-07_4-vermelho.jpg",
+      "2026-12-07_5-app.jpg",
+      "2026-12-07_6-aguas-amarelo.jpg",
+      "2026-12-07_7-aguas-vermelho.jpg",
+      "2026-12-07_8-glossario.jpg"
+    ]
   }
 }
