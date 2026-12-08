@@ -1427,5 +1427,20 @@
       "2026-12-07_7-aguas-vermelho.jpg",
       "2026-12-07_8-glossario.jpg"
     ]
+  },
+  "2026-12-08": {
+    "dia_do_ciclo": 1,
+    "bloco": "Base",
+    "foco": "Técnica",
+    "slides": [
+      "2026-12-08_1-capa.jpg",
+      "2026-12-08_2-verde.jpg",
+      "2026-12-08_3-amarelo.jpg",
+      "2026-12-08_4-vermelho.jpg",
+      "2026-12-08_5-app.jpg",
+      "2026-12-08_6-aguas-amarelo.jpg",
+      "2026-12-08_7-aguas-vermelho.jpg",
+      "2026-12-08_8-glossario.jpg"
+    ]
   }
 }
