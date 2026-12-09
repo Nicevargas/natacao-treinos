@@ -1442,5 +1442,20 @@
       "2026-12-08_7-aguas-vermelho.jpg",
       "2026-12-08_8-glossario.jpg"
     ]
+  },
+  "2026-12-09": {
+    "dia_do_ciclo": 2,
+    "bloco": "Base",
+    "foco": "Resistência",
+    "slides": [
+      "2026-12-09_1-capa.jpg",
+      "2026-12-09_2-verde.jpg",
+      "2026-12-09_3-amarelo.jpg",
+      "2026-12-09_4-vermelho.jpg",
+      "2026-12-09_5-app.jpg",
+      "2026-12-09_6-aguas-amarelo.jpg",
+      "2026-12-09_7-aguas-vermelho.jpg",
+      "2026-12-09_8-glossario.jpg"
+    ]
   }
 }
