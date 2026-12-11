@@ -1472,5 +1472,20 @@
       "2026-12-10_7-aguas-vermelho.jpg",
       "2026-12-10_8-glossario.jpg"
     ]
+  },
+  "2026-12-11": {
+    "dia_do_ciclo": 4,
+    "bloco": "Base",
+    "foco": "Estilos",
+    "slides": [
+      "2026-12-11_1-capa.jpg",
+      "2026-12-11_2-verde.jpg",
+      "2026-12-11_3-amarelo.jpg",
+      "2026-12-11_4-vermelho.jpg",
+      "2026-12-11_5-app.jpg",
+      "2026-12-11_6-aguas-amarelo.jpg",
+      "2026-12-11_7-aguas-vermelho.jpg",
+      "2026-12-11_8-glossario.jpg"
+    ]
   }
 }
