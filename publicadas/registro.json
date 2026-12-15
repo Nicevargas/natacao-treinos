@@ -1532,5 +1532,20 @@
       "2026-12-14_7-aguas-vermelho.jpg",
       "2026-12-14_8-glossario.jpg"
     ]
+  },
+  "2026-12-15": {
+    "dia_do_ciclo": 8,
+    "bloco": "Construção",
+    "foco": "Técnica",
+    "slides": [
+      "2026-12-15_1-capa.jpg",
+      "2026-12-15_2-verde.jpg",
+      "2026-12-15_3-amarelo.jpg",
+      "2026-12-15_4-vermelho.jpg",
+      "2026-12-15_5-app.jpg",
+      "2026-12-15_6-aguas-amarelo.jpg",
+      "2026-12-15_7-aguas-vermelho.jpg",
+      "2026-12-15_8-glossario.jpg"
+    ]
   }
 }
