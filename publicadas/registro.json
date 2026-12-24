@@ -1667,5 +1667,20 @@
       "2026-12-23_7-aguas-vermelho.jpg",
       "2026-12-23_8-glossario.jpg"
     ]
+  },
+  "2026-12-24": {
+    "dia_do_ciclo": 17,
+    "bloco": "Pico",
+    "foco": "Velocidade",
+    "slides": [
+      "2026-12-24_1-capa.jpg",
+      "2026-12-24_2-verde.jpg",
+      "2026-12-24_3-amarelo.jpg",
+      "2026-12-24_4-vermelho.jpg",
+      "2026-12-24_5-app.jpg",
+      "2026-12-24_6-aguas-amarelo.jpg",
+      "2026-12-24_7-aguas-vermelho.jpg",
+      "2026-12-24_8-glossario.jpg"
+    ]
   }
 }
