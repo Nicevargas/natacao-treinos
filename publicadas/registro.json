@@ -1772,5 +1772,20 @@
       "2026-12-30_7-aguas-vermelho.jpg",
       "2026-12-30_8-glossario.jpg"
     ]
+  },
+  "2026-12-31": {
+    "dia_do_ciclo": 24,
+    "bloco": "Regeneração",
+    "foco": "Velocidade",
+    "slides": [
+      "2026-12-31_1-capa.jpg",
+      "2026-12-31_2-verde.jpg",
+      "2026-12-31_3-amarelo.jpg",
+      "2026-12-31_4-vermelho.jpg",
+      "2026-12-31_5-app.jpg",
+      "2026-12-31_6-aguas-amarelo.jpg",
+      "2026-12-31_7-aguas-vermelho.jpg",
+      "2026-12-31_8-glossario.jpg"
+    ]
   }
 }
