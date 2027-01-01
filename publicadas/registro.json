@@ -1787,5 +1787,20 @@
       "2026-12-31_7-aguas-vermelho.jpg",
       "2026-12-31_8-glossario.jpg"
     ]
+  },
+  "2027-01-01": {
+    "dia_do_ciclo": 25,
+    "bloco": "Regeneração",
+    "foco": "Estilos",
+    "slides": [
+      "2027-01-01_1-capa.jpg",
+      "2027-01-01_2-verde.jpg",
+      "2027-01-01_3-amarelo.jpg",
+      "2027-01-01_4-vermelho.jpg",
+      "2027-01-01_5-app.jpg",
+      "2027-01-01_6-aguas-amarelo.jpg",
+      "2027-01-01_7-aguas-vermelho.jpg",
+      "2027-01-01_8-glossario.jpg"
+    ]
   }
 }
